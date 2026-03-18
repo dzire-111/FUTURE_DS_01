@@ -1,6 +1,11 @@
 ## Author
 Desire Sharma
 
+## Project Files
+Due to file size limitations, the main project file is available here:
+[Download Dashboard](https://drive.google.com/file/d/1UL_xfQw6ActbKout0y8xaGfFl22PYgQM/view?usp=sharing)
+
+
 # E-Commerce Sales Dashboard (Power BI)
 ## Project Overview
 This project analyzes an e-commerce sales dataset to identify revenue trends, top-selling products, and regional performance.
