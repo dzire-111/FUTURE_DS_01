@@ -1,49 +1,55 @@
 ## Author
 Desire Sharma
 
-# E-Commerce Sales Dashboard (FUTURE_DS_01)
-
+# E-Commerce Sales Dashboard (Power BI)
 ## Project Overview
+This project analyzes an e-commerce sales dataset to identify revenue trends, top-selling products, and regional performance.
+The goal was to transform raw transactional data into a client-ready business dashboard that supports data-driven decision making.
 
-This project is part of the FUTURE_DS_01 task under the Data Science & Analytics track.
-It focuses on analyzing e-commerce sales data and building an interactive dashboard using Power BI to extract meaningful insights.
+## Dataset
+The dataset used for this project is an e-commerce sales dataset containing transactional data such as sales, products, and regional performance.
+(Link: https://www.kaggle.com/datasets/carrie1/ecommerce-data)
+
+## Tools Used
+- Power BI
+- Data Visualization
+- Data Cleaning
+- Business Analytics
 
 
+## Business Problem
+Businesses often struggle to quickly identify revenue trends, high-performing products, and regional market performance from large transactional datasets.
 
-## Objectives
-
-* Analyze sales performance across different regions and categories
-* Identify top-performing products
-* Understand revenue trends over time
-* Provide actionable business insights
+This dashboard helps decision-makers monitor performance and identify opportunities for growth.
 
 
-
-## Tools & Technologies
-
-* Power BI
-* Microsoft Excel
-* Data Visualization
-
+## Dashboard Features
+- Total Revenue KPI
+- Revenue Trend Over Time
+- Top 10 Products by Revenue
+- Top 10 Countries by Revenue
+- Interactive Country Filter
 
 
 ## Key Insights
-
-* Identified top-performing products contributing to maximum revenue
-* Observed sales trends across different time periods
-* Analyzed regional performance and customer distribution
-* Highlighted areas for potential business growth
-
+- Total revenue generated from the dataset is $8.91M
+- The United Kingdom contributes the largest share of revenue
+- A small number of products drive a large portion of sales
+- Revenue shows a steady upward trend, indicating growing demand
 
 
-## Dataset
+## Business Recommendations
+- Focus marketing efforts on the United Kingdom, the strongest revenue market
+- Promote top-performing products to maximize sales
+- Investigate underperforming regions for potential expansion
+- Use demand trends to improve inventory planning
 
-The dataset used for this project is an e-commerce sales dataset containing transactional data such as sales, products, and regional performance.
 
-(Link: https://www.kaggle.com/datasets/carrie1/ecommerce-data)
+## Repository Contents
+- Power BI dashboard
+- Dashboard screenshot
+- Project documentation
 
-
-
-## 🚀 Conclusion
+## Conclusion
 
 This project demonstrates the use of data visualization tools to transform raw data into meaningful business insights, aiding in better decision-making.
